@@ -1,4 +1,6 @@
-# DvgFiles <sup><sub>`v1.0`</sub></sup>
+`version: 1.0` &nbsp;&nbsp;
+`pastebin: `[`SKTUK0rb`](http://pastebin.com/SKTUK0rb) &nbsp;&nbsp;
+`date: 03-10-2015`
 
 ### Contents
 * [Installation](#installation)
