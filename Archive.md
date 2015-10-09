@@ -1,9 +1,9 @@
 # Archive <sup><sub>`v2.1`</sub></sup>
 
 ### Contents
-* [Usage](#Usage)
-* [Examples](#Examples)
-* [Installation](#Installation)
+* [Usage](#usage)
+* [Examples](#examples)
+* [Installation](#installation)
 
 With archive, you can put all your files and folders (inside folders inside folders...) in one singe file. It works a bit like winrar of 7zip. This is very useful for downloading and installing many files and folders, so you only need to download **one single file!**
 
