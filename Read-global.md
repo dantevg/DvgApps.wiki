@@ -1,8 +1,12 @@
-# Read global <sup><sub>`v1.0`</sub></sup>
+# Read global
+
+`version : 1.0` &nbsp;&nbsp;
+`pastebin: bw8EKigW` &nbsp;&nbsp;
+`date    : 03-10-2015`
 
 ### Contents
-* [Usage](#Usage)
-* [Installation](#Installation)
+* [Usage](#usage)
+* [Installation](#installation)
 
 Read is a global program, that means you can access it from anyehere on your computer, like `edit`, `ls`, `mv` and `cp`.
 It lets you read a file. Just read. No editing and such.
