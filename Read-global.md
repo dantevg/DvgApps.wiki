@@ -1,5 +1,3 @@
-# Read global
-
 `version : 1.0` &nbsp;&nbsp;
 `pastebin: bw8EKigW` &nbsp;&nbsp;
 `date    : 03-10-2015`
