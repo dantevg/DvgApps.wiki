@@ -1,4 +1,6 @@
-# Archive <sup><sub>`v2.1`</sub></sup>
+`version: 2.1 beta` &nbsp;&nbsp;
+`pastebin: `[`coming...`](http://pastebin.com/coming00) &nbsp;&nbsp;
+`date: 09-09-2015`
 
 ### Contents
 * [Usage](#usage)
